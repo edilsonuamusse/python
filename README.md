@@ -10,3 +10,7 @@ Solutions to three CS50 Python exercises:
 - **taqueria.py** — builds an order and calculates the running total.
 - **lines.py** — counts code lines, excluding comments and blank lines
 - **bitcoin.py** — retrieves the Bitcoin price and calculates a quantity's value.
+
+# Assignment #4 — Python
+- jar.py — a Jar class that holds cookies up to a capacity, with deposit and withdraw.
+- test_jar.py — pytest tests for the Jar class.
